@@ -1,6 +1,6 @@
 output "resource_group_name" {
-  description = "Created Resource Group name"
-  value       = azurerm_resource_group.tf_rg.name
+  description = "Existing Resource Group name"
+  value       = data.azurerm_resource_group.existing.name
 }
 
 output "virtual_network_name" {
